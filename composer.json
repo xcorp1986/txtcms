@@ -1,0 +1,24 @@
+{
+    "name": "gpt/txtcms",
+    "authors": [
+        {
+            "name": "codex",
+            "email": "kwan8888@protonmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8",
+        "topthink/think-template": "^3.0",
+        "melbahja/seo": "^3.0",
+        "league/route": "^6.2",
+        "league/container": "^5.2"
+    },
+    "require-dev": {
+        "carthage-software/mago": "^1.43"
+    },
+    "autoload": {
+        "files": [
+            "app/Helpers/functions.php"
+        ]
+    }
+}
